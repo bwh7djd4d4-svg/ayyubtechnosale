@@ -1,7 +1,7 @@
 name: Saytni yangilash
 on:
   schedule:
-    - cron: '17 3 * * *'   # har kuni 08:17 (Toshkent)
+    - cron: '17 3-17/2 * * *'   # har 2 soatda, 08:17–22:17 (Toshkent)
   workflow_dispatch:
 permissions:
   contents: write
