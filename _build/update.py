@@ -59,7 +59,7 @@ for d in data:
         subprocess.run(['curl', '-sS', '--max-time', '30', '-o', tmp, posts[int(d['id'])]['imgs'][0]])
         try:
             from PIL import Image
-            im = Image.open(tmp).convert('RGB'); im.thumbnail((480, 640)); im.save(f, quality=72, optimize=True, progressive=True)
+            im = Image.open(tmp).convert('RGB'); im.thumbnail((600, 800)); im.save(f, quality=78, optimize=True, progressive=True)
         except Exception:
             if os.path.exists(tmp): os.replace(tmp, f)
         if os.path.exists(tmp): os.remove(tmp)
