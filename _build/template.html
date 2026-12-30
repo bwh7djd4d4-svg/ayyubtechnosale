@@ -47,6 +47,8 @@ h2{font-size:clamp(30px,8.4vw,52px);font-weight:800;line-height:1.05;letter-spac
 .th [aria-pressed=true] img{opacity:1;box-shadow:0 0 0 3px var(--lamp)}
 .th{padding-top:20px}
 
+.chk{display:block;background:var(--lamp);text-decoration:none;color:var(--ink)}.chk .w{display:block;padding-block:16px}.chk b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;text-decoration:underline;text-underline-offset:4px}
+
 /* pul bo'yicha tanlash */
 .pick{padding-block:46px 8px}
 .seg{display:grid;width:max-content;grid-template-columns:auto auto;gap:4px;padding:4px;background:var(--stone-2);border-radius:14px;margin-top:16px}
@@ -133,6 +135,7 @@ dialog{width:min(900px,94vw);margin:auto;border-radius:24px}.d{display:grid;grid
   <div class="th" id="th" role="group" aria-label="Oxirgi telefonlar"></div>
 </div></header>
 <main>
+<a class="chk" href="tekshiruv.html"><span class="w"><b>Olishdan oldin 7 ta tekshiruv</b>Ishlatilgan iPhone olayotganda shu ro'yxat bilan tekshiring</span></a>
 <section class="w pick" id="tanlash">
   <h2>Yoningizda qancha bor?</h2>
   <div class="seg" role="group" aria-label="To'lov turi"><button type="button" data-k="price" aria-pressed="true">Naqd olaman</button><button type="button" data-k="down" aria-pressed="false">Boshiga beraman</button></div>
